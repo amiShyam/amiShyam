@@ -1,1 +1,1 @@
-![Profile Views](https://gitspot.engine-app.com/api/amiShyam?style=terminal)
+![Profile Views](https://gitspot.engine-app.com/api/amiShyam?style=pill)
